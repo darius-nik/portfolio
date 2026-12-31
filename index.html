@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Darius Ebrahiminik — Websites and web apps</title>
+<meta name="description" content="Websites and web apps designed and built end to end by Darius Ebrahiminik. Available for remote work.">
+<meta name="theme-color" content="#dddace">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='%23d8452e'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="alternate" hreflang="fa" href="fa/">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="sheet">
+  <header>
+    <a class="mark" href="./">DARIUS / WORKS</a>
+    <nav aria-label="Main">
+      <button data-view="projects" aria-pressed="true">PROJECTS (05)</button>
+      <button data-view="process" aria-pressed="false">PROCESS</button>
+      <button data-view="contact" aria-pressed="false">CONTACT</button>
+      <span class="avail"><i class="dot"></i>AVAILABLE</span>
+    </nav>
+    <a class="lang" href="fa/" lang="fa" hreflang="fa">FA</a>
+  </header>
+
+  <div class="side">
+    <section id="projects">
+      <h1>Websites built like quiet machines.</h1>
+      <p>Websites and web apps, designed and built end to end by Darius Ebrahiminik.</p>
+      <ol class="rows" id="list"></ol>
+      <div class="foot">
+        <div class="toggle" role="group" aria-label="Preview size">
+          <button data-size="desktop" aria-pressed="true">DESKTOP</button><span aria-hidden="true">/</span><button data-size="mobile" aria-pressed="false">MOBILE</button>
+        </div>
+        <a class="btn" id="visit" target="_blank" rel="noopener" href="https://www.niklab.org">VISIT LIVE <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 8.5l7-7M3 1.5h5.5V7"/></svg></a>
+      </div>
+    </section>
+
+    <section id="process" hidden>
+      <h2>One person, start to finish.</h2>
+      <p>You talk to the same person who designs it, writes it and puts it online.</p>
+      <ol class="rows">
+        <li><b>01</b>Agree on what it has to do</li>
+        <li><b>02</b>Design it in the browser</li>
+        <li><b>03</b>Build the site and the server</li>
+        <li><b>04</b>Test on phone and desktop</li>
+        <li><b>05</b>Put it online</li>
+      </ol>
+      <div class="foot"><button class="btn" data-view="contact">START A PROJECT</button></div>
+    </section>
+
+    <section id="contact" hidden>
+      <h2>Tell me what you need built.</h2>
+      <p>Working remotely from Mashhad, Iran.</p>
+      <ul class="rows">
+        <li><a href="mailto:dariusebrahiminik@gmail.com"><b>EM</b>dariusebrahiminik@gmail.com</a></li>
+        <li><a href="tel:+989153267821"><b>PH</b>+98 915 326 7821</a></li>
+        <li><a href="https://linkedin.com/in/darius-ebrahiminik-5a686b2ab" target="_blank" rel="noopener"><b>IN</b>LinkedIn</a></li>
+        <li><a href="https://github.com/darius-nik" target="_blank" rel="noopener"><b>GH</b>github.com/darius-nik</a></li>
+      </ul>
+      <div class="foot"><a class="btn" href="mailto:dariusebrahiminik@gmail.com">EMAIL ME</a><a class="btn" href="Darius-Ebrahiminik-Resume-FA.pdf" download>PERSIAN RESUME</a></div>
+    </section>
+  </div>
+
+  <div class="well">
+    <div class="tray" id="tray" data-size="desktop">
+      <div id="stack"></div>
+      <div class="dim wide" aria-hidden="true"><span>1440px</span></div>
+      <div class="phone">
+        <div class="screen" id="phone"></div>
+        <div class="dim" aria-hidden="true"><span>390px</span></div>
+      </div>
+      <div class="chip" id="chip"></div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="ruler" id="ruler" aria-hidden="true"><canvas id="wave"></canvas><span id="count">03 / 05</span></div>
+    <span class="hint">SCROLL TO FLIP ARCHIVE</span>
+    <div class="dial" id="dial" aria-hidden="true"><canvas id="face"></canvas><div class="hub"><span id="hubn"></span><b id="hubname"></b></div></div>
+  </footer>
+</main>
+<p class="sr" id="live" aria-live="polite"></p>
+<script src="main.js"></script>
+</body>
+</html>

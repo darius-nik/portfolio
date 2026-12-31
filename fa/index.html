@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>داریوش ابراهیمی‌نیک | طراحی سایت و وب‌اپلیکیشن</title>
+<meta name="description" content="طراحی و ساخت سایت و وب‌اپلیکیشن، از اول تا آخر. داریوش ابراهیمی‌نیک، آمادهٔ همکاری دورکاری.">
+<meta name="theme-color" content="#dddace">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='%23d8452e'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="alternate" hreflang="en" href="../">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main class="sheet">
+  <header>
+    <a class="mark" href="./">داریوش / کارها</a>
+    <nav aria-label="منوی اصلی">
+      <button data-view="projects" aria-pressed="true">پروژه‌ها (۰۵)</button>
+      <button data-view="process" aria-pressed="false">روند کار</button>
+      <button data-view="contact" aria-pressed="false">تماس</button>
+      <span class="avail"><i class="dot"></i>آمادهٔ همکاری</span>
+    </nav>
+    <a class="lang" href="../" lang="en" hreflang="en">EN</a>
+  </header>
+
+  <div class="side">
+    <section id="projects">
+      <h1>سایت‌هایی که بی‌صدا کار می‌کنند.</h1>
+      <p>سایت و وب‌اپلیکیشن، از طراحی تا اجرا، کار داریوش ابراهیمی‌نیک.</p>
+      <ol class="rows" id="list"></ol>
+      <div class="foot">
+        <div class="toggle" role="group" aria-label="اندازهٔ پیش‌نمایش">
+          <button data-size="desktop" aria-pressed="true">دسکتاپ</button><span aria-hidden="true">/</span><button data-size="mobile" aria-pressed="false">موبایل</button>
+        </div>
+        <a class="btn" id="visit" target="_blank" rel="noopener" href="https://www.niklab.org">دیدن سایت <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 8.5l7-7M3 1.5h5.5V7"/></svg></a>
+      </div>
+    </section>
+
+    <section id="process" hidden>
+      <h2>از اول تا آخر، با یک نفر.</h2>
+      <p>با همان کسی حرف می‌زنید که طراحی می‌کند، کد می‌نویسد و سایت را بالا می‌آورد.</p>
+      <ol class="rows">
+        <li><b>۰۱</b>توافق روی کاری که باید انجام دهد</li>
+        <li><b>۰۲</b>طراحی در خود مرورگر</li>
+        <li><b>۰۳</b>ساخت سایت و سرور</li>
+        <li><b>۰۴</b>تست روی موبایل و دسکتاپ</li>
+        <li><b>۰۵</b>بالا آوردن سایت</li>
+      </ol>
+      <div class="foot"><button class="btn" data-view="contact">شروع پروژه</button></div>
+    </section>
+
+    <section id="contact" hidden>
+      <h2>بگویید چه چیزی می‌خواهید بسازید.</h2>
+      <p>دورکاری از مشهد.</p>
+      <ul class="rows">
+        <li><a href="mailto:dariusebrahiminik@gmail.com"><b>ایمیل</b><bdi dir="ltr">dariusebrahiminik@gmail.com</bdi></a></li>
+        <li><a href="tel:+989153267821"><b>تلفن</b><bdi dir="ltr">۰۹۱۵ ۳۲۶ ۷۸۲۱</bdi></a></li>
+        <li><a href="https://linkedin.com/in/darius-ebrahiminik-5a686b2ab" target="_blank" rel="noopener"><b>لینکدین</b><bdi dir="ltr">darius-ebrahiminik</bdi></a></li>
+        <li><a href="https://github.com/darius-nik" target="_blank" rel="noopener"><b>گیت‌هاب</b><bdi dir="ltr">darius-nik</bdi></a></li>
+      </ul>
+      <div class="foot"><a class="btn" href="mailto:dariusebrahiminik@gmail.com">نوشتن ایمیل</a><a class="btn" href="../Darius-Ebrahiminik-Resume-FA.pdf" download>دانلود رزومه</a></div>
+    </section>
+  </div>
+
+  <div class="well">
+    <div class="tray" id="tray" data-size="desktop">
+      <div id="stack"></div>
+      <div class="dim wide" aria-hidden="true"><span>۱۴۴۰ پیکسل</span></div>
+      <div class="phone">
+        <div class="screen" id="phone"></div>
+        <div class="dim" aria-hidden="true"><span>۳۹۰ پیکسل</span></div>
+      </div>
+      <div class="chip" id="chip"></div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="ruler" id="ruler" aria-hidden="true"><canvas id="wave"></canvas><span id="count">۰۳ از ۰۵</span></div>
+    <span class="hint">برای ورق زدن اسکرول کنید</span>
+    <div class="dial" id="dial" aria-hidden="true"><canvas id="face"></canvas><div class="hub"><span id="hubn"></span><b id="hubname"></b></div></div>
+  </footer>
+</main>
+<p class="sr" id="live" aria-live="polite"></p>
+<script src="../main.js"></script>
+</body>
+</html>
