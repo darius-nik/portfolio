@@ -113,7 +113,7 @@ function draw(){
     g.strokeStyle=`rgb(${c},${c-2},${c-14})`;g.lineWidth=1;
     g.beginPath();g.moveTo(x,mid-h);g.lineTo(x,mid+h);g.stroke();
   }
-  g.strokeStyle='#d8452e';g.lineWidth=2;g.beginPath();g.moveTo(x0,mid-17*U);g.lineTo(x0,mid+17*U);g.stroke();
+  g.strokeStyle='#e63e21';g.lineWidth=2;g.beginPath();g.moveTo(x0,mid-17*U);g.lineTo(x0,mid+17*U);g.stroke();
   const half=label.offsetWidth/2,hw=hint.offsetWidth+12*U;
   hint.style.opacity=(rtl?x0-half<hw:x0+half>W-hw)?0:1;      // the count needs that corner
   label.style.transform=`translateX(${Math.max(0,Math.min(W-2*half,x0-half)).toFixed(1)}px)`;
@@ -223,7 +223,7 @@ function drawDial(){
     k.save();k.globalAlpha=num;k.translate(bw/2,ay+rad/e);k.rotate(u*TAU*e);k.fillStyle=on?'#141412':'#8b897e';
     k.font=`${on?500:400} 13px ${MONO}`;k.fillText(two(n+1),0,-rad/e+40);k.restore();
   });
-  k.globalAlpha=1;k.strokeStyle=k.fillStyle='#d8452e';k.lineWidth=2;
+  k.globalAlpha=1;k.strokeStyle=k.fillStyle='#e63e21';k.lineWidth=2;
   k.beginPath();k.moveTo(ax,ay-lerp(20,9,e));k.lineTo(ax,ay+lerp(20,27,e));k.stroke();
   if(e>.5){const a=(e-.5)*2;k.globalAlpha=a;k.beginPath();k.moveTo(ax-5.5*a,ay-9);k.lineTo(ax+5.5*a,ay-9);k.lineTo(ax,ay-1);k.fill();k.globalAlpha=1}
 }

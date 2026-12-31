@@ -1,6 +1,6 @@
 /* The whole sheet is drawn on a 1008 x 612 grid. --u is one grid unit. */
 :root{--u:min(80vw / 1008,85vh / 612);--t:var(--u);
-  --ink:#141412;--soft:#5f5e58;--line:#dcdad1;--red:#d8452e;--mono:"IBM Plex Mono",ui-monospace,Consolas,monospace}
+  --ink:#141412;--soft:#5f5e58;--line:#dcdad1;--red:#e63e21;--mono:"IBM Plex Mono",ui-monospace,Consolas,monospace}
 @font-face{font-family:Estedad;src:url(fonts/estedad.woff2) format("woff2");font-weight:100 900;font-display:swap}
 *{box-sizing:border-box;margin:0;padding:0}
 [hidden]{display:none!important}
@@ -16,7 +16,9 @@ ol,ul{list-style:none}
   grid-template:calc(51*var(--u)) 1fr calc(78*var(--u))/calc(363*var(--u)) 1fr;
   box-shadow:0 0 0 1px #fff6,0 calc(3*var(--u)) calc(8*var(--u)) #4a463218,0 calc(20*var(--u)) calc(44*var(--u)) #4a463230}
 header{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;padding:0 calc(28*var(--u));border-bottom:1px solid var(--line)}
-.mark{font-weight:600;font-size:calc(15*var(--u));letter-spacing:-.01em}
+.mark{display:inline-flex;align-items:center;gap:.62em;font-weight:600;font-size:calc(15*var(--u));letter-spacing:.078em}
+.mark svg{height:1.5em;width:auto;margin-block:-.25em;fill:currentColor}
+.mark circle{fill:var(--red)}
 nav{display:flex;align-items:center;gap:calc(18*var(--u));font:400 calc(11*var(--u)) var(--mono)}
 nav button{position:relative;padding:.6em 0}
 nav button::after{content:"";position:absolute;left:0;right:0;bottom:.25em;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .3s}
